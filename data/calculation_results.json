@@ -1,0 +1,65 @@
+{
+  "semi_axes": {
+    "a": 5.0,
+    "b": 4.0,
+    "c": 3.0
+  },
+  "matrix_A_diagonal": [
+    0.04,
+    0.0625,
+    0.1111111111111111
+  ],
+  "scalar_triple_product_abc": 60.0,
+  "volume_exact": "80 * pi",
+  "volume_numeric": 251.327412,
+  "sections": {
+    "x_eq_0_Oyz": {
+      "semi_major": 4.0,
+      "semi_minor": 3.0,
+      "focal_distance": 2.645751,
+      "eccentricity": 0.661438,
+      "area": 37.699112
+    },
+    "y_eq_0_Oxz": {
+      "semi_major": 5.0,
+      "semi_minor": 3.0,
+      "focal_distance": 4.0,
+      "eccentricity": 0.8,
+      "area": 47.12389
+    },
+    "z_eq_0_Oxy": {
+      "semi_major": 5.0,
+      "semi_minor": 4.0,
+      "focal_distance": 3.0,
+      "eccentricity": 0.6,
+      "area": 62.831853
+    }
+  },
+  "farthest_point_experiment": {
+    "max_distance_R": 5.0,
+    "min_distance_R": 3.0,
+    "points": [
+      [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      [
+        5.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gradient_at_M1_5_0_0": [
+      0.4,
+      0.0,
+      0.0
+    ],
+    "tangent_plane_at_M1": "x = 5",
+    "orthogonality_verification": {
+      "dot_n_tau1": 0.0,
+      "dot_n_tau2": 0.0,
+      "distance_origin_to_plane": 5.0
+    }
+  }
+}
